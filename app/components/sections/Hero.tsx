@@ -1,11 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState, useMemo, Suspense } from "react";
+import { useEffect, useRef, useState, useMemo } from "react";
 import { motion } from "framer-motion";
 import { ShieldCheck, Cog, MapPin } from "lucide-react";
-import dynamic from "next/dynamic";
-
-const DroneModel = dynamic(() => import("../DroneModel"), { ssr: false });
+import Image from "next/image";
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -229,7 +227,7 @@ export default function Hero() {
             }}
             className="text-[clamp(1rem,3vw,1.6rem)] tracking-[0.35em] uppercase font-light text-white/50"
           >
-            Sovereign
+            Independent
           </motion.h1>
         </div>
 
@@ -275,7 +273,7 @@ export default function Hero() {
           }}
         />
 
-        {/* Tagline — SOVEREIGN. ADVANCED. LOCAL. */}
+        {/* Tagline — INDEPENDENT. ADVANCED. LOCAL. */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -283,7 +281,7 @@ export default function Hero() {
           className="text-[clamp(0.6rem,1.5vw,0.85rem)] tracking-[0.45em] uppercase font-light mb-16"
           style={{ color: "rgba(168,148,112,0.45)" }}
         >
-          Sovereign. &nbsp;Advanced. &nbsp;Local.
+          Independent. &nbsp;Advanced. &nbsp;Local.
         </motion.p>
 
         {/* ── DRONE SHOWCASE ── */}
@@ -374,23 +372,20 @@ export default function Hero() {
             transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
           />
 
-          {/* Drone 3D model — auto-rotating */}
-          <div
-            className="relative z-10 w-full max-w-[750px] aspect-[4/3]"
-          >
-            <Suspense
-              fallback={
-                <div className="w-full h-full flex items-center justify-center">
-                  <div className="w-12 h-12 border-2 border-[var(--accent)] border-t-transparent rounded-full animate-spin" />
-                </div>
-              }
-            >
-              <DroneModel />
-            </Suspense>
+          {/* Drone hero image */}
+          <div className="relative z-10 w-full max-w-[750px] aspect-[4/3] flex items-center justify-center">
+            <Image
+              src="/drone_v2_hero.png"
+              alt="Counter-UAS Interceptor Drone"
+              width={520}
+              height={520}
+              priority
+              className="w-auto h-full max-h-[480px] object-contain drop-shadow-[0_20px_60px_rgba(0,0,0,0.6)]"
+            />
           </div>
         </motion.div>
 
-        {/* A New Era of Sovereign Defence */}
+        {/* A New Era of Independent Defence */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -400,7 +395,7 @@ export default function Hero() {
           {/* Section title */}
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extralight tracking-[-0.01em] leading-[1.1] text-white/80 mb-10">
             A New Era of{"\n"}
-            <span style={{ color: "rgba(168,148,112,0.7)" }}>Sovereign Defence</span>
+            <span style={{ color: "rgba(168,148,112,0.7)" }}>Independent Defence</span>
           </h2>
 
           {/* Pillars */}
@@ -408,7 +403,7 @@ export default function Hero() {
             {[
               {
                 icon: ShieldCheck,
-                title: "Proven Concept, Sovereign Execution",
+                title: "Proven Concept, Independent Execution",
                 desc: "Inspired by battlefield success, engineered and built in-house.",
               },
               {

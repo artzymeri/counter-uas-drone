@@ -419,10 +419,10 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
                   transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
                 >
                   <Image
-                    src="/favicon.png"
+                    src="/drone.png"
                     alt="Programme Emblem"
-                    width={64}
-                    height={70}
+                    width={84}
+                    height={84}
                     className="opacity-90 brightness-0 invert drop-shadow-[0_0_25px_rgba(110,122,138,0.4)]"
                   />
                 </motion.div>
@@ -569,17 +569,6 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
             </div>
           </motion.div>
 
-          {/* Top-right HUD label */}
-          <motion.div
-            className="absolute top-8 right-8 pointer-events-none"
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 0.35, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-          >
-            <span className="text-[8px] font-mono tracking-[0.25em] uppercase text-[var(--text-muted)]">
-              Riyadh, KSA
-            </span>
-          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>

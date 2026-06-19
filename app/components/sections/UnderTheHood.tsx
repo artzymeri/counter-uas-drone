@@ -330,10 +330,10 @@ export default function UnderTheHood() {
                 }}
               >
                 <Image
-                  src="/how-its-made-drone.png"
+                  src="/drone_v2_how_its_made.png"
                   alt="Drone Internal Architecture — Cutaway View"
-                  width={408}
-                  height={612}
+                  width={516}
+                  height={490}
                   priority
                   className="relative z-10 drop-shadow-[0_30px_80px_rgba(110,122,138,0.15)] drop-shadow-[0_0_50px_rgba(110,122,138,0.08)]"
                   style={{ width: 420, height: "auto" }}

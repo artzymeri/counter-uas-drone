@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sovereign Counter-UAS Programme",
-  description: "Sovereign. Advanced. In-house. — End-to-End Counter-UAS Manufacturing",
+  title: "Independent Counter-UAS Programme",
+  description: "Independent. Advanced. In-house. — End-to-End Counter-UAS Manufacturing",
   icons: {
-    icon: "/favicon.png",
-    apple: "/favicon.png",
+    icon: "/drone.png",
+    apple: "/drone.png",
   },
 };
 

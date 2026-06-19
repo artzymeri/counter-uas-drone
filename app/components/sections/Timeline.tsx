@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Landmark } from "lucide-react";
 
 const WEEKS = [
   {
@@ -44,13 +43,6 @@ const WEEKS = [
       "Quality assurance sign-off & initial batch delivery",
     ],
   },
-];
-
-const ASSISTANCE = [
-  "Dedicated testing grounds & restricted airspace allocation",
-  "Access to military-grade communication frequencies",
-  "Joint R&D funding through a national defence initiative",
-  "Integration support with existing armed-forces C2 systems",
 ];
 
 export default function Timeline() {
@@ -350,71 +342,6 @@ export default function Timeline() {
               </div>
             </div>
           ))}
-        </div>
-      </div>
-
-      {/* State Assistance — dramatic callout */}
-      <div className="max-w-5xl mx-auto">
-        <div className="reveal relative overflow-hidden rounded-3xl border border-[var(--border)]">
-          {/* Top accent */}
-          <div
-            className="h-px"
-            style={{
-              background:
-                "linear-gradient(90deg, var(--accent-warm), transparent 60%)",
-            }}
-          />
-
-          {/* Subtle background glow */}
-          <div
-            className="absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(ellipse 60% 80% at 0% 0%, rgba(155,145,120,0.04), transparent)",
-            }}
-          />
-
-          <div className="relative p-10 sm:p-14">
-            <div className="flex items-start gap-6 mb-10">
-              <div
-                className="flex-shrink-0 w-14 h-14 rounded-2xl flex items-center justify-center"
-                style={{
-                  background: "rgba(155,145,120,0.06)",
-                  border: "1px solid rgba(155,145,120,0.1)",
-                }}
-              >
-                <Landmark
-                  size={22}
-                  strokeWidth={1.5}
-                  style={{ color: "var(--accent-warm)" }}
-                />
-              </div>
-              <div>
-                <span className="text-[14px] tracking-[0.3em] uppercase text-[var(--accent-warm)] font-mono block mb-2">
-                  Programme Support
-                </span>
-                <h3 className="text-3xl sm:text-4xl font-extralight text-white/90 tracking-tight">
-                  State Assistance Required
-                </h3>
-              </div>
-            </div>
-
-            <div className="pl-20 space-y-0">
-              {ASSISTANCE.map((item, i) => (
-                <div key={i} className="group">
-                  <div className="flex items-start gap-4 py-4 border-b border-[var(--border)] last:border-0">
-                    <span
-                      className="mt-2.5 flex-shrink-0 w-1 h-1 rounded-full opacity-60"
-                      style={{ background: "var(--accent-warm)" }}
-                    />
-                    <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed group-hover:text-[var(--text)] transition-colors duration-300">
-                      {item}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
 
